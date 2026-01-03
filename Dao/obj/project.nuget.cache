@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "KJAiWurtGtI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Dao\\Dao.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Pc\\.nuget\\packages\\servicestack.interfaces\\10.0.4\\servicestack.interfaces.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

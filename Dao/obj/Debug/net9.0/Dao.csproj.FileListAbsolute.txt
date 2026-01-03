@@ -1,0 +1,12 @@
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Dao\bin\Debug\net9.0\Dao.deps.json
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Dao\bin\Debug\net9.0\Dao.dll
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Dao\bin\Debug\net9.0\Dao.pdb
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Dao\obj\Debug\net9.0\Dao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Dao\obj\Debug\net9.0\Dao.AssemblyInfoInputs.cache
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Dao\obj\Debug\net9.0\Dao.AssemblyInfo.cs
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Dao\obj\Debug\net9.0\Dao.csproj.CoreCompileInputs.cache
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Dao\obj\Debug\net9.0\Dao.dll
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Dao\obj\Debug\net9.0\refint\Dao.dll
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Dao\obj\Debug\net9.0\Dao.pdb
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Dao\obj\Debug\net9.0\ref\Dao.dll
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Dao\obj\Debug\net9.0\Dao.csproj.AssemblyReference.cache

@@ -1,0 +1,664 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD813AA0-B3BE-478F-AC35-BFE46E2B5AFF}|..\\UIL\\UIL.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\uil\\controllers\\tgroupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD813AA0-B3BE-478F-AC35-BFE46E2B5AFF}|..\\UIL\\UIL.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\uil\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D9DBC93-7D0A-4C1C-9529-96EAA3DFA9E3}|..\\BLL\\BLL.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\bll\\tgroupbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\semestrlab1_csharp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\semestrlab1_csharp\\apiclients\\tgroupapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|solutionrelative:apiclients\\tgroupapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD813AA0-B3BE-478F-AC35-BFE46E2B5AFF}|..\\UIL\\UIL.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\uil\\uil.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E29BD7D-07C4-449E-949E-CAA1AA31B4E2}|..\\Core\\Core.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\core\\core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F99CB3F-D5D3-445C-94A0-7389B860899A}|..\\Repository\\Repository.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\semestrlab1_csharp\\semestrlab1_csharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|solutionrelative:semestrlab1_csharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\semestrlab1_csharp\\apiclients\\trelationapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|solutionrelative:apiclients\\trelationapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\semestrlab1_csharp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E29BD7D-07C4-449E-949E-CAA1AA31B4E2}|..\\Core\\Core.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\core\\crudrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E29BD7D-07C4-449E-949E-CAA1AA31B4E2}|..\\Core\\Core.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\core\\crudrelationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B794151-6177-44A5-8516-3285A8F70ECA}|..\\Dao\\Dao.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\dao\\entities\\tgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F99CB3F-D5D3-445C-94A0-7389B860899A}|..\\Repository\\Repository.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\repository\\grouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E29BD7D-07C4-449E-949E-CAA1AA31B4E2}|..\\Core\\Core.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\core\\abstractcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD813AA0-B3BE-478F-AC35-BFE46E2B5AFF}|..\\UIL\\UIL.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\uil\\controllers\\tpropertycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD813AA0-B3BE-478F-AC35-BFE46E2B5AFF}|..\\UIL\\UIL.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\uil\\controllers\\trelationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D9DBC93-7D0A-4C1C-9529-96EAA3DFA9E3}|..\\BLL\\BLL.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\bll\\trelationbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\semestrlab1_csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\semestrlab1_csharp\\apiclients\\tpropertyapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|solutionrelative:apiclients\\tpropertyapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9CE96F-1FD0-4A45-BA4B-9F9F7ACFFE7A}|..\\Blo\\Blo.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\blo\\tgroupblo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D9DBC93-7D0A-4C1C-9529-96EAA3DFA9E3}|..\\BLL\\BLL.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\bll\\tpropertybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E29BD7D-07C4-449E-949E-CAA1AA31B4E2}|..\\Core\\Core.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\core\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9CE96F-1FD0-4A45-BA4B-9F9F7ACFFE7A}|..\\Blo\\Blo.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\blo\\blo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D9DBC93-7D0A-4C1C-9529-96EAA3DFA9E3}|..\\BLL\\BLL.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9CE96F-1FD0-4A45-BA4B-9F9F7ACFFE7A}|..\\Blo\\Blo.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\blo\\trelationblo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9A6B560-5066-4A66-9B78-63627C470A5C}|..\\Mapper\\Mapper.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\mapper\\trelationmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9A6B560-5066-4A66-9B78-63627C470A5C}|..\\Mapper\\Mapper.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\mapper\\tgroupmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD813AA0-B3BE-478F-AC35-BFE46E2B5AFF}|..\\UIL\\UIL.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\uil\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9CE96F-1FD0-4A45-BA4B-9F9F7ACFFE7A}|..\\Blo\\Blo.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\blo\\tpropertyblo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9A6B560-5066-4A66-9B78-63627C470A5C}|..\\Mapper\\Mapper.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\mapper\\tpropertymapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E29BD7D-07C4-449E-949E-CAA1AA31B4E2}|..\\Core\\Core.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\core\\irelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B794151-6177-44A5-8516-3285A8F70ECA}|..\\Dao\\Dao.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\dao\\entities\\trelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9A6B560-5066-4A66-9B78-63627C470A5C}|..\\Mapper\\Mapper.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\mapper\\mapper.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B794151-6177-44A5-8516-3285A8F70ECA}|..\\Dao\\Dao.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\dao\\entities\\tproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B794151-6177-44A5-8516-3285A8F70ECA}|..\\Dao\\Dao.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\dao\\iprimary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F99CB3F-D5D3-445C-94A0-7389B860899A}|..\\Repository\\Repository.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\repository\\tpropertyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F99CB3F-D5D3-445C-94A0-7389B860899A}|..\\Repository\\Repository.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\repository\\trelationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|c:\\users\\pc\\desktop\\education\\c#\\semestrlab1_winforms\\semestrlab1_csharp\\semestrlab1_csharp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{104A28D1-A95A-47CC-919F-8148A05F8D12}|SemestrLab1_CSHARP.csproj|solutionrelative:semestrlab1_csharp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 148,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 21,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T16:35:17.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TrelationApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\ApiClients\\TrelationApiClient.cs",
+              "RelativeDocumentMoniker": "ApiClients\\TrelationApiClient.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\ApiClients\\TrelationApiClient.cs",
+              "RelativeToolTip": "ApiClients\\TrelationApiClient.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T16:22:58.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TpropertyApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\ApiClients\\TpropertyApiClient.cs",
+              "RelativeDocumentMoniker": "ApiClients\\TpropertyApiClient.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\ApiClients\\TpropertyApiClient.cs",
+              "RelativeToolTip": "ApiClients\\TpropertyApiClient.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwD8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T16:12:56.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TgroupApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\ApiClients\\TgroupApiClient.cs",
+              "RelativeDocumentMoniker": "ApiClients\\TgroupApiClient.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\ApiClients\\TgroupApiClient.cs",
+              "RelativeToolTip": "ApiClients\\TgroupApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:30:55.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UIL.csproj",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\UIL\\UIL.csproj",
+              "RelativeDocumentMoniker": "..\\UIL\\UIL.csproj",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\UIL\\UIL.csproj",
+              "RelativeToolTip": "..\\UIL\\UIL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T18:19:28.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Blo.csproj",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Blo\\Blo.csproj",
+              "RelativeDocumentMoniker": "..\\Blo\\Blo.csproj",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Blo\\Blo.csproj",
+              "RelativeToolTip": "..\\Blo\\Blo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T20:01:47.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TrelationBll.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\BLL\\TrelationBll.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\TrelationBll.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\BLL\\TrelationBll.cs",
+              "RelativeToolTip": "..\\BLL\\TrelationBll.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwCQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T19:22:27.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TpropertyBll.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\BLL\\TpropertyBll.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\TpropertyBll.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\BLL\\TpropertyBll.cs",
+              "RelativeToolTip": "..\\BLL\\TpropertyBll.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwGgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T19:12:01.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BLL.csproj",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\BLL\\BLL.csproj",
+              "RelativeDocumentMoniker": "..\\BLL\\BLL.csproj",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\BLL\\BLL.csproj",
+              "RelativeToolTip": "..\\BLL\\BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T18:54:27.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TgroupBll.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\BLL\\TgroupBll.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\TgroupBll.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\BLL\\TgroupBll.cs",
+              "RelativeToolTip": "..\\BLL\\TgroupBll.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T18:34:57.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:53:59.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Repository.csproj",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Repository\\Repository.csproj",
+              "RelativeDocumentMoniker": "..\\Repository\\Repository.csproj",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Repository\\Repository.csproj",
+              "RelativeToolTip": "..\\Repository\\Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T17:21:36.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TrelationMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Mapper\\TrelationMapper.cs",
+              "RelativeDocumentMoniker": "..\\Mapper\\TrelationMapper.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Mapper\\TrelationMapper.cs",
+              "RelativeToolTip": "..\\Mapper\\TrelationMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:50:12.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Core.csproj",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Core\\Core.csproj",
+              "RelativeDocumentMoniker": "..\\Core\\Core.csproj",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Core\\Core.csproj",
+              "RelativeToolTip": "..\\Core\\Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T16:45:59.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IPrimary.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Dao\\IPrimary.cs",
+              "RelativeDocumentMoniker": "..\\Dao\\IPrimary.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Dao\\IPrimary.cs",
+              "RelativeToolTip": "..\\Dao\\IPrimary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:44:53.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TrelationBlo.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Blo\\TrelationBlo.cs",
+              "RelativeDocumentMoniker": "..\\Blo\\TrelationBlo.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Blo\\TrelationBlo.cs",
+              "RelativeToolTip": "..\\Blo\\TrelationBlo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:44:25.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TRELATIONController.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\UIL\\Controllers\\TRELATIONController.cs",
+              "RelativeDocumentMoniker": "..\\UIL\\Controllers\\TRELATIONController.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\UIL\\Controllers\\TRELATIONController.cs",
+              "RelativeToolTip": "..\\UIL\\Controllers\\TRELATIONController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:43:45.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TPROPERTYController.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\UIL\\Controllers\\TPROPERTYController.cs",
+              "RelativeDocumentMoniker": "..\\UIL\\Controllers\\TPROPERTYController.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\UIL\\Controllers\\TPROPERTYController.cs",
+              "RelativeToolTip": "..\\UIL\\Controllers\\TPROPERTYController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:19:03.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\UIL\\Program.cs",
+              "RelativeDocumentMoniker": "..\\UIL\\Program.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\UIL\\Program.cs",
+              "RelativeToolTip": "..\\UIL\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T21:09:19.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TGROUPController.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\UIL\\Controllers\\TGROUPController.cs",
+              "RelativeDocumentMoniker": "..\\UIL\\Controllers\\TGROUPController.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\UIL\\Controllers\\TGROUPController.cs",
+              "RelativeToolTip": "..\\UIL\\Controllers\\TGROUPController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T20:41:05.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\UIL\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "..\\UIL\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\UIL\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "..\\UIL\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T20:39:31.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TpropertyMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Mapper\\TpropertyMapper.cs",
+              "RelativeDocumentMoniker": "..\\Mapper\\TpropertyMapper.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Mapper\\TpropertyMapper.cs",
+              "RelativeToolTip": "..\\Mapper\\TpropertyMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:02:09.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Mapper.csproj",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Mapper\\Mapper.csproj",
+              "RelativeDocumentMoniker": "..\\Mapper\\Mapper.csproj",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Mapper\\Mapper.csproj",
+              "RelativeToolTip": "..\\Mapper\\Mapper.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-13T09:54:48.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TpropertyBlo.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Blo\\TpropertyBlo.cs",
+              "RelativeDocumentMoniker": "..\\Blo\\TpropertyBlo.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Blo\\TpropertyBlo.cs",
+              "RelativeToolTip": "..\\Blo\\TpropertyBlo.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T09:40:17.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TgroupBlo.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Blo\\TgroupBlo.cs",
+              "RelativeDocumentMoniker": "..\\Blo\\TgroupBlo.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Blo\\TgroupBlo.cs",
+              "RelativeToolTip": "..\\Blo\\TgroupBlo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T09:29:33.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TGROUPMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Mapper\\TGROUPMapper.cs",
+              "RelativeDocumentMoniker": "..\\Mapper\\TGROUPMapper.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Mapper\\TGROUPMapper.cs",
+              "RelativeToolTip": "..\\Mapper\\TGROUPMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T09:26:31.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TRELATIONRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Repository\\TRELATIONRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repository\\TRELATIONRepository.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Repository\\TRELATIONRepository.cs",
+              "RelativeToolTip": "..\\Repository\\TRELATIONRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:09:56.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TRELATION.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Dao\\Entities\\TRELATION.cs",
+              "RelativeDocumentMoniker": "..\\Dao\\Entities\\TRELATION.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Dao\\Entities\\TRELATION.cs",
+              "RelativeToolTip": "..\\Dao\\Entities\\TRELATION.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:09:04.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TPROPERTY.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Dao\\Entities\\TPROPERTY.cs",
+              "RelativeDocumentMoniker": "..\\Dao\\Entities\\TPROPERTY.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Dao\\Entities\\TPROPERTY.cs",
+              "RelativeToolTip": "..\\Dao\\Entities\\TPROPERTY.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:08:49.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SemestrLab1_CSHARP.csproj",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\SemestrLab1_CSHARP.csproj",
+              "RelativeDocumentMoniker": "SemestrLab1_CSHARP.csproj",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\SemestrLab1_CSHARP.csproj",
+              "RelativeToolTip": "SemestrLab1_CSHARP.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-12T15:15:15.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SemestrLab1_CSHARP",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\SemestrLab1_CSHARP.csproj",
+              "RelativeDocumentMoniker": "SemestrLab1_CSHARP.csproj",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\SemestrLab1_CSHARP.csproj",
+              "RelativeToolTip": "SemestrLab1_CSHARP.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-12T15:14:48.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TGROUP.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Dao\\Entities\\TGROUP.cs",
+              "RelativeDocumentMoniker": "..\\Dao\\Entities\\TGROUP.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Dao\\Entities\\TGROUP.cs",
+              "RelativeToolTip": "..\\Dao\\Entities\\TGROUP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:03:55.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAQwBQCAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:02:56.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GROUPRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Repository\\GROUPRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repository\\GROUPRepository.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Repository\\GROUPRepository.cs",
+              "RelativeToolTip": "..\\Repository\\GROUPRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:11:28.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TPROPERTYRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Repository\\TPROPERTYRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repository\\TPROPERTYRepository.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Repository\\TPROPERTYRepository.cs",
+              "RelativeToolTip": "..\\Repository\\TPROPERTYRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:11:20.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Core\\IRepository.cs",
+              "RelativeDocumentMoniker": "..\\Core\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Core\\IRepository.cs",
+              "RelativeToolTip": "..\\Core\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:03:19.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IRelation.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Core\\IRelation.cs",
+              "RelativeDocumentMoniker": "..\\Core\\IRelation.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Core\\IRelation.cs",
+              "RelativeToolTip": "..\\Core\\IRelation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:03:18.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AbstractContext.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Core\\AbstractContext.cs",
+              "RelativeDocumentMoniker": "..\\Core\\AbstractContext.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Core\\AbstractContext.cs",
+              "RelativeToolTip": "..\\Core\\AbstractContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:26:28.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CRUDRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Core\\CRUDRepository.cs",
+              "RelativeDocumentMoniker": "..\\Core\\CRUDRepository.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Core\\CRUDRepository.cs",
+              "RelativeToolTip": "..\\Core\\CRUDRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:26:12.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CRUDRelationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Core\\CRUDRelationRepository.cs",
+              "RelativeDocumentMoniker": "..\\Core\\CRUDRelationRepository.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\Core\\CRUDRelationRepository.cs",
+              "RelativeToolTip": "..\\Core\\CRUDRelationRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwBoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:26:11.187Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\education\\C#\\SemestrLab1_WinForms\\SemestrLab1_CSHARP\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:02:52.764Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

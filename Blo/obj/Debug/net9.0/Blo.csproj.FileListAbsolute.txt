@@ -1,0 +1,17 @@
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\bin\Debug\net9.0\Blo.deps.json
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\bin\Debug\net9.0\Blo.dll
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\bin\Debug\net9.0\Blo.pdb
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\bin\Debug\net9.0\Core.dll
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\bin\Debug\net9.0\Dao.dll
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\bin\Debug\net9.0\Core.pdb
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\bin\Debug\net9.0\Dao.pdb
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\obj\Debug\net9.0\Blo.csproj.AssemblyReference.cache
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\obj\Debug\net9.0\Blo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\obj\Debug\net9.0\Blo.AssemblyInfoInputs.cache
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\obj\Debug\net9.0\Blo.AssemblyInfo.cs
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\obj\Debug\net9.0\Blo.csproj.CoreCompileInputs.cache
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\obj\Debug\net9.0\Blo.csproj.Up2Date
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\obj\Debug\net9.0\Blo.dll
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\obj\Debug\net9.0\refint\Blo.dll
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\obj\Debug\net9.0\Blo.pdb
+C:\Users\Pc\Desktop\education\C#\SemestrLab1_WinForms\Blo\obj\Debug\net9.0\ref\Blo.dll
