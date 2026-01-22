@@ -1,0 +1,27 @@
+# SemestrLab_1 — Hierarchical Data Management System
+
+## 📋 Overview
+This project is a distributed system consisting of a **Web API (Backend)** and a **Desktop Client (WinForms)**. The primary focus is on implementing a clean, N-Tier architecture to manage complex data relationships and hierarchical structures.
+
+## 🏗️ System Architecture
+The application follows the principle of **Separation of Concerns (SoC)** and is divided into several logical layers:
+
+*   **Data Access Layer (Repository & DAO):** Built on **Entity Framework Core**. It features a **Generic Repository** pattern to unify CRUD operations. Database models, including composite keys for the `trelation` table, are configured via **Fluent API** within the `AbstractContext`.
+*   **Business Logic Layer (BLL & BLO):** Logic is encapsulated in a separate layer using Business Logic Objects (**BLO**). A dedicated **Mapper** layer ensures that DAO entities (database schema) are isolated from the application's business logic.
+*   **Presentation & Integration Layer (UIL):** 
+    *   The Server-side is built with **ASP.NET Core Web API**, providing a RESTful interface.
+    *   The Client-side (WinForms) interacts with the backend via custom **ApiClients**, utilizing `HttpClient` and asynchronous JSON processing.
+
+## 🔑 Key Technical Features
+*   **Generics Implementation:** The universal `CRUDRepository<T>` minimizes boilerplate code and ensures a consistent approach to data handling across different entities.
+*   **Dependency Injection (DI):** All system components are registered in the **IoC container** via `AddScoped` in `Program.cs`, ensuring loose coupling and high testability.
+*   **API Documentation:** **Swagger (OpenAPI)** is integrated for real-time endpoint testing and seamless backend-to-client integration.
+*   **Distributed Approach:** The system mimics a real-world production environment where the client and server are decoupled, communicating exclusively through HTTP/REST.
+
+## 🛠️ Technology Stack
+*   **Backend:** C#, .NET 8/9, ASP.NET Core Web API.
+*   **ORM:** Entity Framework Core (PostgreSQL provider).
+*   **Database:** PostgreSQL (Schema designed and implemented manually via SQL scripts).
+*   **Frontend/Client:** WinForms (C#), `HttpClient` for API consumption.
+*   **Documentation:** Swagger UI.
+
